@@ -1,3 +1,5 @@
+
+# Hey, I'm Yudith
 ## Hi there 👋
 
 <!--
@@ -14,3 +16,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+### github stats
+[![GitHub Streak](https://github-streak-bijay-shre-stha.vercel.app/api/streak-image?username=sindresorhus&theme=github)](https://github-streak-bijay-shre-stha.vercel.app/sindresorhus?theme=github)
+
+![Most Used Languages](https://raw.githubusercontent.com/cesaralvrz/github-stats-transparent/output/generated/languages.svg)
+
+![Most Used Languages](https://raw.githubusercontent.com/yudith1234/github-stats-transparent/output/generated/languages.svg)
